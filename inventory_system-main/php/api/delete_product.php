@@ -17,7 +17,7 @@ if ($id <= 0) {
     exit();
 }
 
-// Soft delete the product so we don't break stock_logs
+// Soft delete the product so we don't break stock_logs nigga
 $sql = "UPDATE products SET archived_at = NOW() WHERE id = ? AND archived_at IS NULL";
 $stmt = mysqli_prepare($conn, $sql);
 mysqli_stmt_bind_param($stmt, "i", $id);
